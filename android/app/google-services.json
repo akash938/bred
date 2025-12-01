@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "545940273294",
+    "project_id": "bred-52607",
+    "storage_bucket": "bred-52607.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545940273294:android:ad12541da3935fc35db1df",
+        "android_client_info": {
+          "package_name": "com.example.velora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKYaS4WKXhutd3zrgy2R8kFRiGMaqfs8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545940273294:android:4d43ae61eee395095db1df",
+        "android_client_info": {
+          "package_name": "com.example.velora.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKYaS4WKXhutd3zrgy2R8kFRiGMaqfs8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
